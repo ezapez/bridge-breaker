@@ -1,0 +1,11 @@
+{
+  "name": "Bridge Breaker",
+  "short_name": "Bridge Breaker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1a2e",
+  "theme_color": "#0b1a2e",
+  "icons": []
+}
