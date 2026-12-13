@@ -1,0 +1,11 @@
+Bridge Breaker - third-party art
+
+KayKit Adventurers Character Pack 1.0 and KayKit Skeletons Character Pack 1.0
+by Kay Lousberg (www.kaylousberg.com) - CC0 1.0 (public domain)
+https://creativecommons.org/publicdomain/zero/1.0/
+Used for: squad soldiers (Knight), brutes (Barbarian), horde minions (Skeleton Minion / Warrior).
+Weapons and props removed, meshes simplified for crowds (tools/prep-units.mjs).
+
+HDRI "Venice Sunset" from Poly Haven (polyhaven.com) - CC0 1.0
+
+Metro Bay bridge modules, gate frame and HP crate: modelled in Blender for this game by Grok Bot.
